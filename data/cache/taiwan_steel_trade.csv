@@ -129,6 +129,7 @@ month,flow,partner,product,value
 2026-08,export,asean,carbon,114859.0
 2026-09,export,asean,carbon,104047.0
 2026-10,export,asean,carbon,84475.0
+2026-11,export,asean,carbon,79522.0
 2016-01,export,au,carbon,9198.0
 2016-02,export,au,carbon,18080.0
 2016-03,export,au,carbon,9948.0
@@ -259,6 +260,7 @@ month,flow,partner,product,value
 2026-08,export,au,carbon,23938.0
 2026-09,export,au,carbon,23462.0
 2026-10,export,au,carbon,24088.0
+2026-11,export,au,carbon,26766.0
 2016-01,export,br,carbon,48.0
 2016-02,export,br,carbon,420.0
 2016-03,export,br,carbon,461.0
@@ -382,6 +384,7 @@ month,flow,partner,product,value
 2026-08,export,br,carbon,6603.0
 2026-09,export,br,carbon,862.0
 2026-10,export,br,carbon,2094.0
+2026-11,export,br,carbon,1935.0
 2016-01,export,ca,carbon,1355.0
 2016-02,export,ca,carbon,5516.0
 2016-03,export,ca,carbon,9684.0
@@ -512,6 +515,7 @@ month,flow,partner,product,value
 2026-08,export,ca,carbon,6306.0
 2026-09,export,ca,carbon,20389.0
 2026-10,export,ca,carbon,10970.0
+2026-11,export,ca,carbon,19091.0
 2016-01,export,cn,carbon,46672.0
 2016-02,export,cn,carbon,37987.0
 2016-03,export,cn,carbon,52477.0
@@ -642,6 +646,7 @@ month,flow,partner,product,value
 2026-08,export,cn,carbon,9048.0
 2026-09,export,cn,carbon,10261.0
 2026-10,export,cn,carbon,8638.0
+2026-11,export,cn,carbon,15630.0
 2016-01,export,eu,carbon,32806.0
 2016-02,export,eu,carbon,16060.0
 2016-03,export,eu,carbon,17695.0
@@ -772,6 +777,7 @@ month,flow,partner,product,value
 2026-08,export,eu,carbon,8129.0
 2026-09,export,eu,carbon,30618.0
 2026-10,export,eu,carbon,68042.0
+2026-11,export,eu,carbon,45053.0
 2016-01,export,hk,carbon,7515.0
 2016-02,export,hk,carbon,5304.0
 2016-03,export,hk,carbon,5853.0
@@ -902,6 +908,7 @@ month,flow,partner,product,value
 2026-08,export,hk,carbon,464.0
 2026-09,export,hk,carbon,1028.0
 2026-10,export,hk,carbon,374.0
+2026-11,export,hk,carbon,1339.0
 2016-01,export,id,carbon,8338.0
 2016-02,export,id,carbon,6191.0
 2016-03,export,id,carbon,11395.0
@@ -1032,6 +1039,7 @@ month,flow,partner,product,value
 2026-08,export,id,carbon,2299.0
 2026-09,export,id,carbon,2954.0
 2026-10,export,id,carbon,2234.0
+2026-11,export,id,carbon,2952.0
 2016-01,export,in,carbon,2064.0
 2016-02,export,in,carbon,765.0
 2016-03,export,in,carbon,1134.0
@@ -1162,6 +1170,7 @@ month,flow,partner,product,value
 2026-08,export,in,carbon,152.0
 2026-09,export,in,carbon,371.0
 2026-10,export,in,carbon,403.0
+2026-11,export,in,carbon,1323.0
 2016-01,export,jp,carbon,25542.0
 2016-02,export,jp,carbon,32639.0
 2016-03,export,jp,carbon,21723.0
@@ -1292,6 +1301,7 @@ month,flow,partner,product,value
 2026-08,export,jp,carbon,24912.0
 2026-09,export,jp,carbon,38425.0
 2026-10,export,jp,carbon,30881.0
+2026-11,export,jp,carbon,48572.0
 2016-01,export,kr,carbon,5018.0
 2016-02,export,kr,carbon,9277.0
 2016-03,export,kr,carbon,7520.0
@@ -1422,6 +1432,7 @@ month,flow,partner,product,value
 2026-08,export,kr,carbon,2510.0
 2026-09,export,kr,carbon,12251.0
 2026-10,export,kr,carbon,16344.0
+2026-11,export,kr,carbon,17161.0
 2016-01,export,mx,carbon,6035.0
 2016-02,export,mx,carbon,7894.0
 2016-03,export,mx,carbon,17044.0
@@ -1552,6 +1563,7 @@ month,flow,partner,product,value
 2026-08,export,mx,carbon,62000.0
 2026-09,export,mx,carbon,85291.0
 2026-10,export,mx,carbon,28965.0
+2026-11,export,mx,carbon,29563.0
 2016-01,export,my,carbon,17467.0
 2016-02,export,my,carbon,18554.0
 2016-03,export,my,carbon,28515.0
@@ -1682,6 +1694,7 @@ month,flow,partner,product,value
 2026-08,export,my,carbon,25288.0
 2026-09,export,my,carbon,27088.0
 2026-10,export,my,carbon,20185.0
+2026-11,export,my,carbon,10772.0
 2016-01,export,ru,carbon,32.0
 2016-02,export,ru,carbon,31.0
 2016-03,export,ru,carbon,154.0
@@ -1768,6 +1781,7 @@ month,flow,partner,product,value
 2026-08,export,ru,carbon,195.0
 2026-09,export,ru,carbon,189.0
 2026-10,export,ru,carbon,271.0
+2026-11,export,ru,carbon,231.0
 2016-01,export,th,carbon,30474.0
 2016-02,export,th,carbon,27227.0
 2016-03,export,th,carbon,32333.0
@@ -1898,6 +1912,7 @@ month,flow,partner,product,value
 2026-08,export,th,carbon,30426.0
 2026-09,export,th,carbon,16801.0
 2026-10,export,th,carbon,30065.0
+2026-11,export,th,carbon,18033.0
 2016-01,export,tr,carbon,35.0
 2016-03,export,tr,carbon,59.0
 2016-04,export,tr,carbon,47.0
@@ -2104,6 +2119,7 @@ month,flow,partner,product,value
 2026-08,export,us,carbon,39934.0
 2026-09,export,us,carbon,53285.0
 2026-10,export,us,carbon,113796.0
+2026-11,export,us,carbon,66743.0
 2016-01,export,vn,carbon,30241.0
 2016-02,export,vn,carbon,39208.0
 2016-03,export,vn,carbon,57429.0
@@ -2234,6 +2250,7 @@ month,flow,partner,product,value
 2026-08,export,vn,carbon,51598.0
 2026-09,export,vn,carbon,46980.0
 2026-10,export,vn,carbon,22138.0
+2026-11,export,vn,carbon,42353.0
 2016-01,export,world,carbon,313309.0
 2016-02,export,world,carbon,297686.0
 2016-03,export,world,carbon,375711.0
@@ -2364,6 +2381,7 @@ month,flow,partner,product,value
 2026-08,export,world,carbon,318393.0
 2026-09,export,world,carbon,426409.0
 2026-10,export,world,carbon,437513.0
+2026-11,export,world,carbon,399637.0
 2016-01,export,asean,stainless,26980.0
 2016-02,export,asean,stainless,26823.0
 2016-03,export,asean,stainless,31192.0
@@ -2494,6 +2512,7 @@ month,flow,partner,product,value
 2026-08,export,asean,stainless,29506.0
 2026-09,export,asean,stainless,30023.0
 2026-10,export,asean,stainless,29802.0
+2026-11,export,asean,stainless,30834.0
 2016-01,export,au,stainless,6939.0
 2016-02,export,au,stainless,3313.0
 2016-03,export,au,stainless,3327.0
@@ -2624,6 +2643,7 @@ month,flow,partner,product,value
 2026-08,export,au,stainless,5630.0
 2026-09,export,au,stainless,7211.0
 2026-10,export,au,stainless,5448.0
+2026-11,export,au,stainless,3813.0
 2016-01,export,br,stainless,117.0
 2016-02,export,br,stainless,13.0
 2016-03,export,br,stainless,36.0
@@ -2749,6 +2769,7 @@ month,flow,partner,product,value
 2026-08,export,br,stainless,1314.0
 2026-09,export,br,stainless,1563.0
 2026-10,export,br,stainless,1494.0
+2026-11,export,br,stainless,947.0
 2016-01,export,ca,stainless,2693.0
 2016-02,export,ca,stainless,2957.0
 2016-03,export,ca,stainless,3400.0
@@ -2879,6 +2900,7 @@ month,flow,partner,product,value
 2026-08,export,ca,stainless,8605.0
 2026-09,export,ca,stainless,5378.0
 2026-10,export,ca,stainless,6162.0
+2026-11,export,ca,stainless,7691.0
 2016-01,export,cn,stainless,12173.0
 2016-02,export,cn,stainless,8612.0
 2016-03,export,cn,stainless,9380.0
@@ -3009,6 +3031,7 @@ month,flow,partner,product,value
 2026-08,export,cn,stainless,8353.0
 2026-09,export,cn,stainless,10291.0
 2026-10,export,cn,stainless,8127.0
+2026-11,export,cn,stainless,5691.0
 2016-01,export,eu,stainless,37236.0
 2016-02,export,eu,stainless,30450.0
 2016-03,export,eu,stainless,33478.0
@@ -3139,6 +3162,7 @@ month,flow,partner,product,value
 2026-08,export,eu,stainless,30562.0
 2026-09,export,eu,stainless,17879.0
 2026-10,export,eu,stainless,14797.0
+2026-11,export,eu,stainless,15540.0
 2016-01,export,hk,stainless,4585.0
 2016-02,export,hk,stainless,3578.0
 2016-03,export,hk,stainless,4454.0
@@ -3269,6 +3293,7 @@ month,flow,partner,product,value
 2026-08,export,hk,stainless,2313.0
 2026-09,export,hk,stainless,1415.0
 2026-10,export,hk,stainless,766.0
+2026-11,export,hk,stainless,1144.0
 2016-01,export,id,stainless,2398.0
 2016-02,export,id,stainless,1703.0
 2016-03,export,id,stainless,3149.0
@@ -3399,6 +3424,7 @@ month,flow,partner,product,value
 2026-08,export,id,stainless,1919.0
 2026-09,export,id,stainless,1155.0
 2026-10,export,id,stainless,864.0
+2026-11,export,id,stainless,2093.0
 2016-01,export,in,stainless,3626.0
 2016-02,export,in,stainless,4255.0
 2016-03,export,in,stainless,3353.0
@@ -3529,6 +3555,7 @@ month,flow,partner,product,value
 2026-08,export,in,stainless,5258.0
 2026-09,export,in,stainless,6490.0
 2026-10,export,in,stainless,5596.0
+2026-11,export,in,stainless,12010.0
 2016-01,export,jp,stainless,7271.0
 2016-02,export,jp,stainless,5740.0
 2016-03,export,jp,stainless,6614.0
@@ -3659,6 +3686,7 @@ month,flow,partner,product,value
 2026-08,export,jp,stainless,7009.0
 2026-09,export,jp,stainless,10105.0
 2026-10,export,jp,stainless,12612.0
+2026-11,export,jp,stainless,13347.0
 2016-01,export,kr,stainless,14137.0
 2016-02,export,kr,stainless,12296.0
 2016-03,export,kr,stainless,16901.0
@@ -3789,6 +3817,7 @@ month,flow,partner,product,value
 2026-08,export,kr,stainless,20273.0
 2026-09,export,kr,stainless,17535.0
 2026-10,export,kr,stainless,16342.0
+2026-11,export,kr,stainless,13568.0
 2016-01,export,mx,stainless,3096.0
 2016-02,export,mx,stainless,1283.0
 2016-03,export,mx,stainless,2397.0
@@ -3919,6 +3948,7 @@ month,flow,partner,product,value
 2026-08,export,mx,stainless,4150.0
 2026-09,export,mx,stainless,3610.0
 2026-10,export,mx,stainless,2818.0
+2026-11,export,mx,stainless,967.0
 2016-01,export,my,stainless,6248.0
 2016-02,export,my,stainless,8842.0
 2016-03,export,my,stainless,6421.0
@@ -4049,6 +4079,7 @@ month,flow,partner,product,value
 2026-08,export,my,stainless,6317.0
 2026-09,export,my,stainless,5508.0
 2026-10,export,my,stainless,8264.0
+2026-11,export,my,stainless,5053.0
 2016-01,export,ru,stainless,4700.0
 2016-02,export,ru,stainless,4896.0
 2016-03,export,ru,stainless,4265.0
@@ -4287,6 +4318,7 @@ month,flow,partner,product,value
 2026-08,export,th,stainless,7711.0
 2026-09,export,th,stainless,11680.0
 2026-10,export,th,stainless,7059.0
+2026-11,export,th,stainless,9628.0
 2016-01,export,tr,stainless,4277.0
 2016-02,export,tr,stainless,2577.0
 2016-03,export,tr,stainless,5787.0
@@ -4417,6 +4449,7 @@ month,flow,partner,product,value
 2026-08,export,tr,stainless,6447.0
 2026-09,export,tr,stainless,2445.0
 2026-10,export,tr,stainless,1809.0
+2026-11,export,tr,stainless,2051.0
 2016-01,export,us,stainless,17915.0
 2016-02,export,us,stainless,11187.0
 2016-03,export,us,stainless,18781.0
@@ -4547,6 +4580,7 @@ month,flow,partner,product,value
 2026-08,export,us,stainless,28015.0
 2026-09,export,us,stainless,30267.0
 2026-10,export,us,stainless,31185.0
+2026-11,export,us,stainless,34568.0
 2016-01,export,vn,stainless,3675.0
 2016-02,export,vn,stainless,2663.0
 2016-03,export,vn,stainless,4403.0
@@ -4677,6 +4711,7 @@ month,flow,partner,product,value
 2026-08,export,vn,stainless,8579.0
 2026-09,export,vn,stainless,8000.0
 2026-10,export,vn,stainless,7302.0
+2026-11,export,vn,stainless,10015.0
 2016-01,export,world,stainless,180939.0
 2016-02,export,world,stainless,146126.0
 2016-03,export,world,stainless,173523.0
@@ -4807,6 +4842,7 @@ month,flow,partner,product,value
 2026-08,export,world,stainless,173701.0
 2026-09,export,world,stainless,168107.0
 2026-10,export,world,stainless,159514.0
+2026-11,export,world,stainless,160938.0
 2016-01,import,asean,carbon,4910.0
 2016-02,import,asean,carbon,1669.0
 2016-03,import,asean,carbon,2124.0
@@ -4937,6 +4973,7 @@ month,flow,partner,product,value
 2026-08,import,asean,carbon,38721.0
 2026-09,import,asean,carbon,18250.0
 2026-10,import,asean,carbon,12187.0
+2026-11,import,asean,carbon,32748.0
 2016-01,import,au,carbon,125.0
 2016-02,import,au,carbon,111.0
 2016-03,import,au,carbon,463.0
@@ -5071,6 +5108,7 @@ month,flow,partner,product,value
 2026-05,import,br,carbon,23.0
 2026-06,import,br,carbon,1.0
 2026-09,import,br,carbon,12.0
+2026-11,import,br,carbon,12.0
 2016-01,import,ca,carbon,27.0
 2016-02,import,ca,carbon,17.0
 2016-03,import,ca,carbon,25.0
@@ -5136,6 +5174,7 @@ month,flow,partner,product,value
 2024-10,import,ca,carbon,23.0
 2025-05,import,ca,carbon,16.0
 2025-09,import,ca,carbon,1.0
+2026-11,import,ca,carbon,43.0
 2016-01,import,cn,carbon,49223.0
 2016-02,import,cn,carbon,21568.0
 2016-03,import,cn,carbon,42078.0
@@ -5266,6 +5305,7 @@ month,flow,partner,product,value
 2026-08,import,cn,carbon,65426.0
 2026-09,import,cn,carbon,38447.0
 2026-10,import,cn,carbon,54180.0
+2026-11,import,cn,carbon,62536.0
 2016-01,import,eu,carbon,1290.0
 2016-02,import,eu,carbon,289.0
 2016-03,import,eu,carbon,878.0
@@ -5396,6 +5436,7 @@ month,flow,partner,product,value
 2026-08,import,eu,carbon,754.0
 2026-09,import,eu,carbon,763.0
 2026-10,import,eu,carbon,870.0
+2026-11,import,eu,carbon,533.0
 2016-06,import,hk,carbon,1.0
 2019-10,import,hk,carbon,4.0
 2020-03,import,hk,carbon,4.0
@@ -5524,6 +5565,7 @@ month,flow,partner,product,value
 2026-08,import,id,carbon,13712.0
 2026-09,import,id,carbon,5604.0
 2026-10,import,id,carbon,560.0
+2026-11,import,id,carbon,10434.0
 2016-01,import,in,carbon,37.0
 2016-02,import,in,carbon,507.0
 2016-03,import,in,carbon,44.0
@@ -5648,6 +5690,7 @@ month,flow,partner,product,value
 2026-08,import,in,carbon,30.0
 2026-09,import,in,carbon,1747.0
 2026-10,import,in,carbon,528.0
+2026-11,import,in,carbon,21364.0
 2016-01,import,jp,carbon,47913.0
 2016-02,import,jp,carbon,52127.0
 2016-03,import,jp,carbon,68412.0
@@ -5778,6 +5821,7 @@ month,flow,partner,product,value
 2026-08,import,jp,carbon,105946.0
 2026-09,import,jp,carbon,71278.0
 2026-10,import,jp,carbon,70304.0
+2026-11,import,jp,carbon,66267.0
 2016-01,import,kr,carbon,14989.0
 2016-02,import,kr,carbon,15492.0
 2016-03,import,kr,carbon,34155.0
@@ -5908,6 +5952,7 @@ month,flow,partner,product,value
 2026-08,import,kr,carbon,48123.0
 2026-09,import,kr,carbon,31598.0
 2026-10,import,kr,carbon,26740.0
+2026-11,import,kr,carbon,17422.0
 2016-07,import,mx,carbon,2.0
 2017-05,import,mx,carbon,25.0
 2018-10,import,mx,carbon,7.0
@@ -6045,6 +6090,7 @@ month,flow,partner,product,value
 2026-06,import,my,carbon,7401.0
 2026-07,import,my,carbon,72.0
 2026-08,import,my,carbon,128.0
+2026-11,import,my,carbon,5446.0
 2016-01,import,ru,carbon,22693.0
 2016-02,import,ru,carbon,36813.0
 2016-03,import,ru,carbon,30457.0
@@ -6175,6 +6221,7 @@ month,flow,partner,product,value
 2026-08,import,ru,carbon,25065.0
 2026-09,import,ru,carbon,5012.0
 2026-10,import,ru,carbon,24022.0
+2026-11,import,ru,carbon,30292.0
 2016-01,import,th,carbon,3657.0
 2016-02,import,th,carbon,1149.0
 2016-03,import,th,carbon,1308.0
@@ -6305,6 +6352,7 @@ month,flow,partner,product,value
 2026-08,import,th,carbon,655.0
 2026-09,import,th,carbon,860.0
 2026-10,import,th,carbon,343.0
+2026-11,import,th,carbon,2170.0
 2016-01,import,tr,carbon,56.0
 2016-02,import,tr,carbon,8.0
 2016-04,import,tr,carbon,4.0
@@ -6522,6 +6570,7 @@ month,flow,partner,product,value
 2026-08,import,us,carbon,307.0
 2026-09,import,us,carbon,106.0
 2026-10,import,us,carbon,84.0
+2026-11,import,us,carbon,99.0
 2016-01,import,vn,carbon,438.0
 2016-02,import,vn,carbon,400.0
 2016-03,import,vn,carbon,556.0
@@ -6652,6 +6701,7 @@ month,flow,partner,product,value
 2026-08,import,vn,carbon,24226.0
 2026-09,import,vn,carbon,11786.0
 2026-10,import,vn,carbon,11260.0
+2026-11,import,vn,carbon,14697.0
 2016-01,import,world,carbon,142340.0
 2016-02,import,world,carbon,142324.0
 2016-03,import,world,carbon,179980.0
@@ -6782,6 +6832,7 @@ month,flow,partner,product,value
 2026-08,import,world,carbon,284702.0
 2026-09,import,world,carbon,167566.0
 2026-10,import,world,carbon,189465.0
+2026-11,import,world,carbon,231622.0
 2016-01,import,asean,scrap,3116.0
 2016-02,import,asean,scrap,2908.0
 2016-03,import,asean,scrap,3139.0
@@ -6912,6 +6963,7 @@ month,flow,partner,product,value
 2026-08,import,asean,scrap,764.0
 2026-09,import,asean,scrap,1750.0
 2026-10,import,asean,scrap,2096.0
+2026-11,import,asean,scrap,1446.0
 2016-01,import,au,scrap,3168.0
 2016-02,import,au,scrap,2431.0
 2016-03,import,au,scrap,2600.0
@@ -7042,6 +7094,7 @@ month,flow,partner,product,value
 2026-08,import,au,scrap,3121.0
 2026-09,import,au,scrap,2330.0
 2026-10,import,au,scrap,3384.0
+2026-11,import,au,scrap,6940.0
 2016-01,import,br,scrap,328.0
 2016-02,import,br,scrap,19.0
 2016-03,import,br,scrap,668.0
@@ -7151,6 +7204,7 @@ month,flow,partner,product,value
 2026-08,import,br,scrap,43.0
 2026-09,import,br,scrap,43.0
 2026-10,import,br,scrap,29.0
+2026-11,import,br,scrap,27.0
 2016-01,import,ca,scrap,836.0
 2016-02,import,ca,scrap,697.0
 2016-03,import,ca,scrap,612.0
@@ -7281,6 +7335,7 @@ month,flow,partner,product,value
 2026-08,import,ca,scrap,1536.0
 2026-09,import,ca,scrap,1712.0
 2026-10,import,ca,scrap,970.0
+2026-11,import,ca,scrap,792.0
 2016-01,import,cn,scrap,1207.0
 2016-02,import,cn,scrap,683.0
 2016-03,import,cn,scrap,587.0
@@ -7411,6 +7466,7 @@ month,flow,partner,product,value
 2026-08,import,cn,scrap,3691.0
 2026-09,import,cn,scrap,3588.0
 2026-10,import,cn,scrap,3326.0
+2026-11,import,cn,scrap,4413.0
 2016-01,import,eu,scrap,628.0
 2016-02,import,eu,scrap,580.0
 2016-03,import,eu,scrap,588.0
@@ -7525,6 +7581,7 @@ month,flow,partner,product,value
 2026-05,import,eu,scrap,24.0
 2026-06,import,eu,scrap,78.0
 2026-07,import,eu,scrap,18.0
+2026-11,import,eu,scrap,18.0
 2016-01,import,hk,scrap,5370.0
 2016-02,import,hk,scrap,1358.0
 2016-03,import,hk,scrap,3156.0
@@ -7655,6 +7712,7 @@ month,flow,partner,product,value
 2026-08,import,hk,scrap,1885.0
 2026-09,import,hk,scrap,1864.0
 2026-10,import,hk,scrap,1972.0
+2026-11,import,hk,scrap,3121.0
 2016-01,import,id,scrap,447.0
 2016-02,import,id,scrap,673.0
 2016-03,import,id,scrap,672.0
@@ -7763,6 +7821,7 @@ month,flow,partner,product,value
 2026-05,import,id,scrap,32.0
 2026-07,import,id,scrap,71.0
 2026-09,import,id,scrap,17.0
+2026-11,import,id,scrap,30.0
 2016-06,import,in,scrap,63.0
 2016-07,import,in,scrap,146.0
 2016-08,import,in,scrap,69.0
@@ -7794,6 +7853,7 @@ month,flow,partner,product,value
 2021-08,import,in,scrap,25.0
 2021-11,import,in,scrap,20.0
 2023-09,import,in,scrap,220.0
+2026-11,import,in,scrap,66.0
 2016-01,import,jp,scrap,9703.0
 2016-02,import,jp,scrap,18368.0
 2016-03,import,jp,scrap,17068.0
@@ -7924,6 +7984,7 @@ month,flow,partner,product,value
 2026-08,import,jp,scrap,1157.0
 2026-09,import,jp,scrap,1671.0
 2026-10,import,jp,scrap,1991.0
+2026-11,import,jp,scrap,5611.0
 2016-01,import,kr,scrap,936.0
 2016-02,import,kr,scrap,691.0
 2016-03,import,kr,scrap,982.0
@@ -8053,6 +8114,7 @@ month,flow,partner,product,value
 2026-08,import,kr,scrap,1229.0
 2026-09,import,kr,scrap,447.0
 2026-10,import,kr,scrap,135.0
+2026-11,import,kr,scrap,583.0
 2016-01,import,mx,scrap,1307.0
 2016-02,import,mx,scrap,478.0
 2016-03,import,mx,scrap,1526.0
@@ -8183,6 +8245,7 @@ month,flow,partner,product,value
 2026-08,import,mx,scrap,398.0
 2026-09,import,mx,scrap,304.0
 2026-10,import,mx,scrap,1193.0
+2026-11,import,mx,scrap,508.0
 2016-01,import,my,scrap,426.0
 2016-02,import,my,scrap,126.0
 2016-03,import,my,scrap,241.0
@@ -8313,6 +8376,7 @@ month,flow,partner,product,value
 2026-08,import,my,scrap,69.0
 2026-09,import,my,scrap,155.0
 2026-10,import,my,scrap,390.0
+2026-11,import,my,scrap,245.0
 2016-05,import,ru,scrap,5051.0
 2016-07,import,ru,scrap,2954.0
 2016-08,import,ru,scrap,5443.0
@@ -8482,6 +8546,7 @@ month,flow,partner,product,value
 2026-08,import,th,scrap,371.0
 2026-09,import,th,scrap,1049.0
 2026-10,import,th,scrap,693.0
+2026-11,import,th,scrap,540.0
 2019-02,import,tr,scrap,24.0
 2019-06,import,tr,scrap,125.0
 2019-08,import,tr,scrap,39.0
@@ -8667,6 +8732,7 @@ month,flow,partner,product,value
 2026-08,import,us,scrap,34739.0
 2026-09,import,us,scrap,24624.0
 2026-10,import,us,scrap,22492.0
+2026-11,import,us,scrap,30090.0
 2016-01,import,vn,scrap,1003.0
 2016-02,import,vn,scrap,633.0
 2016-03,import,vn,scrap,243.0
@@ -8795,6 +8861,7 @@ month,flow,partner,product,value
 2026-08,import,vn,scrap,40.0
 2026-09,import,vn,scrap,31.0
 2026-10,import,vn,scrap,46.0
+2026-11,import,vn,scrap,105.0
 2016-01,import,world,scrap,45222.0
 2016-02,import,world,scrap,46093.0
 2016-03,import,world,scrap,57901.0
@@ -8925,6 +8992,7 @@ month,flow,partner,product,value
 2026-08,import,world,scrap,60430.0
 2026-09,import,world,scrap,49953.0
 2026-10,import,world,scrap,50282.0
+2026-11,import,world,scrap,62988.0
 2016-01,import,asean,stainless,1501.0
 2016-02,import,asean,stainless,1660.0
 2016-03,import,asean,stainless,1123.0
@@ -9055,6 +9123,7 @@ month,flow,partner,product,value
 2026-08,import,asean,stainless,169486.0
 2026-09,import,asean,stainless,61440.0
 2026-10,import,asean,stainless,149072.0
+2026-11,import,asean,stainless,135126.0
 2016-01,import,au,stainless,6.0
 2016-03,import,au,stainless,10.0
 2016-06,import,au,stainless,7.0
@@ -9296,6 +9365,7 @@ month,flow,partner,product,value
 2026-08,import,cn,stainless,19057.0
 2026-09,import,cn,stainless,19341.0
 2026-10,import,cn,stainless,9321.0
+2026-11,import,cn,stainless,14221.0
 2016-01,import,eu,stainless,5440.0
 2016-02,import,eu,stainless,4288.0
 2016-03,import,eu,stainless,4774.0
@@ -9426,6 +9496,7 @@ month,flow,partner,product,value
 2026-08,import,eu,stainless,5148.0
 2026-09,import,eu,stainless,5079.0
 2026-10,import,eu,stainless,3200.0
+2026-11,import,eu,stainless,4688.0
 2016-04,import,hk,stainless,27.0
 2016-05,import,hk,stainless,14.0
 2016-08,import,hk,stainless,28.0
@@ -9601,6 +9672,7 @@ month,flow,partner,product,value
 2026-08,import,id,stainless,149414.0
 2026-09,import,id,stainless,56373.0
 2026-10,import,id,stainless,145438.0
+2026-11,import,id,stainless,132165.0
 2016-01,import,in,stainless,1206.0
 2016-02,import,in,stainless,1541.0
 2016-03,import,in,stainless,1523.0
@@ -9731,6 +9803,7 @@ month,flow,partner,product,value
 2026-08,import,in,stainless,8629.0
 2026-09,import,in,stainless,5825.0
 2026-10,import,in,stainless,1887.0
+2026-11,import,in,stainless,5151.0
 2016-01,import,jp,stainless,18094.0
 2016-02,import,jp,stainless,10815.0
 2016-03,import,jp,stainless,18545.0
@@ -9861,6 +9934,7 @@ month,flow,partner,product,value
 2026-08,import,jp,stainless,9790.0
 2026-09,import,jp,stainless,10757.0
 2026-10,import,jp,stainless,9202.0
+2026-11,import,jp,stainless,16519.0
 2016-01,import,kr,stainless,11241.0
 2016-02,import,kr,stainless,6097.0
 2016-03,import,kr,stainless,6040.0
@@ -9991,6 +10065,7 @@ month,flow,partner,product,value
 2026-08,import,kr,stainless,2680.0
 2026-09,import,kr,stainless,4409.0
 2026-10,import,kr,stainless,2117.0
+2026-11,import,kr,stainless,1562.0
 2016-01,import,mx,stainless,25.0
 2016-03,import,mx,stainless,102.0
 2016-04,import,mx,stainless,10.0
@@ -10177,6 +10252,7 @@ month,flow,partner,product,value
 2026-08,import,my,stainless,747.0
 2026-09,import,my,stainless,856.0
 2026-10,import,my,stainless,787.0
+2026-11,import,my,stainless,616.0
 2023-08,import,ru,stainless,11.0
 2023-10,import,ru,stainless,10.0
 2023-11,import,ru,stainless,11.0
@@ -10313,6 +10389,7 @@ month,flow,partner,product,value
 2026-08,import,th,stainless,1338.0
 2026-09,import,th,stainless,449.0
 2026-10,import,th,stainless,843.0
+2026-11,import,th,stainless,939.0
 2016-02,import,tr,stainless,12.0
 2016-04,import,tr,stainless,79.0
 2018-03,import,tr,stainless,46.0
@@ -10452,6 +10529,7 @@ month,flow,partner,product,value
 2026-08,import,us,stainless,1788.0
 2026-09,import,us,stainless,826.0
 2026-10,import,us,stainless,2388.0
+2026-11,import,us,stainless,1620.0
 2016-01,import,vn,stainless,57.0
 2016-03,import,vn,stainless,195.0
 2016-04,import,vn,stainless,441.0
@@ -10577,6 +10655,7 @@ month,flow,partner,product,value
 2026-08,import,vn,stainless,17987.0
 2026-09,import,vn,stainless,3733.0
 2026-10,import,vn,stainless,1981.0
+2026-11,import,vn,stainless,1406.0
 2016-01,import,world,stainless,120080.0
 2016-02,import,world,stainless,85076.0
 2016-03,import,world,stainless,150733.0
@@ -10707,6 +10786,7 @@ month,flow,partner,product,value
 2026-08,import,world,stainless,216743.0
 2026-09,import,world,stainless,107984.0
 2026-10,import,world,stainless,177389.0
+2026-11,import,world,stainless,178987.0
 2016-01,index,world,export_qty,98.31
 2016-02,index,world,export_qty,75.93
 2016-03,index,world,export_qty,101.94
