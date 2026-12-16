@@ -645,7 +645,7 @@ month,flow,partner,product,value
 2026-07,export,cn,carbon,13704.0
 2026-08,export,cn,carbon,9048.0
 2026-09,export,cn,carbon,10261.0
-2026-10,export,cn,carbon,8638.0
+2026-10,export,cn,carbon,8635.0
 2026-11,export,cn,carbon,15630.0
 2016-01,export,eu,carbon,32806.0
 2016-02,export,eu,carbon,16060.0
@@ -2380,7 +2380,7 @@ month,flow,partner,product,value
 2026-07,export,world,carbon,409094.0
 2026-08,export,world,carbon,318393.0
 2026-09,export,world,carbon,426409.0
-2026-10,export,world,carbon,437513.0
+2026-10,export,world,carbon,437510.0
 2026-11,export,world,carbon,399637.0
 2016-01,export,asean,stainless,26980.0
 2016-02,export,asean,stainless,26823.0
@@ -4579,7 +4579,7 @@ month,flow,partner,product,value
 2026-07,export,us,stainless,33513.0
 2026-08,export,us,stainless,28015.0
 2026-09,export,us,stainless,30267.0
-2026-10,export,us,stainless,31185.0
+2026-10,export,us,stainless,31172.0
 2026-11,export,us,stainless,34568.0
 2016-01,export,vn,stainless,3675.0
 2016-02,export,vn,stainless,2663.0
@@ -4841,7 +4841,7 @@ month,flow,partner,product,value
 2026-07,export,world,stainless,179097.0
 2026-08,export,world,stainless,173701.0
 2026-09,export,world,stainless,168107.0
-2026-10,export,world,stainless,159514.0
+2026-10,export,world,stainless,159501.0
 2026-11,export,world,stainless,160938.0
 2016-01,import,asean,carbon,4910.0
 2016-02,import,asean,carbon,1669.0
@@ -10916,7 +10916,8 @@ month,flow,partner,product,value
 2026-07,index,world,export_qty,73.96
 2026-08,index,world,export_qty,71.05
 2026-09,index,world,export_qty,70.01
-2026-10,index,world,export_qty,70.65
+2026-10,index,world,export_qty,70.71
+2026-11,index,world,export_qty,83.99
 2016-01,index,world,export_uv,87.5
 2016-02,index,world,export_uv,87.61
 2016-03,index,world,export_uv,86.16
@@ -11046,7 +11047,8 @@ month,flow,partner,product,value
 2026-07,index,world,export_uv,125.16
 2026-08,index,world,export_uv,129.73
 2026-09,index,world,export_uv,130.41
-2026-10,index,world,export_uv,132.38
+2026-10,index,world,export_uv,132.3
+2026-11,index,world,export_uv,133.22
 2016-01,index,world,import_qty,83.73
 2016-02,index,world,import_qty,69.85
 2016-03,index,world,import_qty,103.59
@@ -11177,6 +11179,7 @@ month,flow,partner,product,value
 2026-08,index,world,import_qty,74.35
 2026-09,index,world,import_qty,50.68
 2026-10,index,world,import_qty,59.9
+2026-11,index,world,import_qty,69.97
 2016-01,index,world,import_uv,60.16
 2016-02,index,world,import_uv,58.92
 2016-03,index,world,import_uv,57.84
@@ -11306,4 +11309,5 @@ month,flow,partner,product,value
 2026-07,index,world,import_uv,97.82
 2026-08,index,world,import_uv,100.24
 2026-09,index,world,import_uv,95.62
-2026-10,index,world,import_uv,95.44
+2026-10,index,world,import_uv,95.45
+2026-11,index,world,import_uv,98.89
